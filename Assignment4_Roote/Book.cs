@@ -11,6 +11,8 @@ namespace Assignment4_Roote
         private string password = "secret";
         internal int copiesInStock = 5;
 
+        public string Title="clean code";
+
 
     }
 }

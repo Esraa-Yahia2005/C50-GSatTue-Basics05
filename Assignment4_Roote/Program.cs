@@ -17,9 +17,16 @@
             //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? 
             // Why ?
 
-            Console.WriteLine(book.copiesInStock); 
+            Console.WriteLine(book.copiesInStock);
 
-            #endregion 
+            #endregion
+
+            #region Question3
+            //Add a public string Title; field to Book. Set it and print it from Main
+
+            Console.WriteLine(book.Title);
+            #endregion
+
 
 
 
