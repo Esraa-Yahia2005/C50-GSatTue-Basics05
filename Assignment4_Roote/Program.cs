@@ -1,4 +1,5 @@
-﻿using System.Drawing;
+﻿using Microsoft.VisualBasic;
+using System.Drawing;
 
 namespace Assignment4_Roote
 {
@@ -79,6 +80,23 @@ namespace Assignment4_Roote
             string genreText = "Science";
             Genre genre3 = (Genre)Enum.Parse(typeof(Genre), genreText);
             Console.WriteLine(genre3);
+
+            #endregion
+
+
+            #region Question9
+            //Given string genreText = "Mystery"; (not a valid Genre value), use Enum.TryParse() to 
+            //attempt the conversion.Print "Unknown genre" if it fails.
+
+            string genreText2 = "Mystery";
+            if (Enum.TryParse(genreText2, out Genre genre4))
+            {
+                Console.WriteLine(genre4);
+            }
+            else
+            {
+                Console.WriteLine("Unknown genre");
+            }
 
             #endregion
 
