@@ -53,6 +53,17 @@ namespace Assignment4_Roote
 
 
 
+            #region Question6
+            //Given int genreNumber = 1;, cast it into a Genre value and print the result.
+
+            int genreNumber = 1;
+            Genre genre = (Genre)genreNumber;
+            Console.WriteLine(genre);
+
+            #endregion
+
+
+
 
         }
     }
