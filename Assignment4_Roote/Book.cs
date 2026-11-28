@@ -13,6 +13,17 @@ namespace Assignment4_Roote
 
         public string Title="clean code";
 
+        public Genre BookGenre { get; set; } 
 
+
+
+    }
+
+
+    enum Genre
+    {
+        Fiction,
+        NonFiction,
+        Science
     }
 }
