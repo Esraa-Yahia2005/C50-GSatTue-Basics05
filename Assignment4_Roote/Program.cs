@@ -13,7 +13,13 @@
             #endregion
 
 
+            #region Question2
+            //Add an internal int copiesInStock = 5; field to Book. Print it from Main. Does it compile? 
+            // Why ?
 
+            Console.WriteLine(book.copiesInStock); 
+
+            #endregion 
 
 
 
